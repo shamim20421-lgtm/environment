@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-100 text-slate-900 antialiased;
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-image:
+    radial-gradient(circle at top right, rgba(15, 76, 129, 0.14), transparent 28%),
+    linear-gradient(180deg, #f8fbff 0%, #eef4f9 100%);
+}
+
+a {
+  @apply transition-colors;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 1.5rem;
+  z-index: 0;
+}

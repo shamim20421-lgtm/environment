@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/hotspots/[id]/page": "app/hotspots/[id]/page.js",
+  "/enforcement/page": "app/enforcement/page.js",
+  "/map-view/page": "app/map-view/page.js",
+  "/page": "app/page.js"
+}
